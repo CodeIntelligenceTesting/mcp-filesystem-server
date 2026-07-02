@@ -1,6 +1,6 @@
 module github.com/mark3labs/mcp-filesystem-server
 
-go 1.23.2
+go 1.25.0
 
 require (
 	github.com/gabriel-vasile/mimetype v1.4.3
@@ -14,6 +14,6 @@ require (
 	github.com/pmezard/go-difflib v1.0.0 // indirect
 	github.com/spf13/cast v1.7.1 // indirect
 	github.com/yosida95/uritemplate/v3 v3.0.2 // indirect
-	golang.org/x/net v0.21.0 // indirect
+	golang.org/x/net v0.55.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
